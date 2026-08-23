@@ -1,0 +1,4 @@
+Revision history for Uniform::HTMX::Example
+
+0.03  2026-08-23
+        - added parse_multipart_stream to reduce boilerplate
