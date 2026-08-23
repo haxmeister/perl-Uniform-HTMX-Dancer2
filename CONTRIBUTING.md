@@ -1,6 +1,6 @@
-# Contributing to Uniform::Example
+# Contributing to Uniform::HTMX::Dancer2
 
-Thank you for contributing to `Uniform::HTMX::Example`!
+Thank you for contributing to `Uniform::HTMX::Dancer2`!
 
 ---
 
@@ -8,8 +8,8 @@ Thank you for contributing to `Uniform::HTMX::Example`!
 
 1. **Fork and Clone:**
    ```bash
-   git clone [https://github.com/haxmeister/perl-Uniform-HTMX-Example.git](https://github.com/haxmeister/perl-Uniform-HTMX-Example.git)
-   cd perl-Uniform-Example
+   git clone [https://github.com/haxmeister/perl-Uniform-HTMX-Dancer2.git](https://github.com/haxmeister/perl-Uniform-HTMX-Dancer2.git)
+   cd perl-Uniform-HTMX-Dancer2
    ```
 
 2. **Install Dependencies:**

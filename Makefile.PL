@@ -3,10 +3,10 @@ use warnings;
 use ExtUtils::MakeMaker;
 
 WriteMakefile(
-    NAME             => 'Uniform::Example',
-    AUTHOR           => 'Your Name <you@cpan.org>',
-    VERSION_FROM     => 'lib/Uniform/HTMX/Example.pm',
-    ABSTRACT_FROM    => 'lib/Uniform/HTMX/Example.pm',
+    NAME             => 'Uniform::HTMX::Dancer2',
+    AUTHOR           => 'Joshua S. Day <HAX@cpan.org>',
+    VERSION_FROM     => 'lib/Uniform/HTMX/Dancer2.pm',
+    ABSTRACT_FROM    => 'lib/Uniform/HTMX/Dancer2.pm',
     LICENSE          => 'perl_5',
     MIN_PERL_VERSION => '5.020',
     CONFIGURE_REQUIRES => {
@@ -23,11 +23,11 @@ WriteMakefile(
         resources   => {
             repository => {
                 type => 'git',
-                url  => 'https://github.com/your-org/perl-Uniform-HTMX-Example.git',
-                web  => 'https://github.com/your-org/perl-Uniform-HTMX-Example',
+                url  => 'https://github.com/your-org/perl-Uniform-HTMX-Dancer2.git',
+                web  => 'https://github.com/your-org/perl-Uniform-HTMX-Dancer2',
             },
             bugtracker => {
-                web => 'https://github.com/your-org/perl-Uniform-HTMX-Example/issues',
+                web => 'https://github.com/your-org/perl-Uniform-HTMX-Dancer2/issues',
             },
         },
     },

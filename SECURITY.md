@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Version  1.02
+Version 1.00
 
 ---
 
@@ -11,4 +11,4 @@ Version  1.02
 To report a security vulnerability, contact:
 
 * **Author:** Joshua S. Day `<HAX@cpan.org>`
-* **Repository:** [haxmeister/perl-Uniform-HTMX-Example](https://github.com/haxmeister/perl-Uniform-HTMX-Example)
+* **Repository:** [haxmeister/perl-Uniform-HTMX-Dancer2](https://github.com/haxmeister/perl-Uniform-HTMX-Dancer2)

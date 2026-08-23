@@ -1,4 +1,4 @@
-Revision history for Uniform::HTMX::Example
+Revision history for Uniform::HTMX::Dancer2
 
-0.03  2026-08-23
-        - added parse_multipart_stream to reduce boilerplate
+1.00  2026-08-23
+        - Initial release of HTMX integration for Dancer2
